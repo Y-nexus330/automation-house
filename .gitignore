@@ -6,3 +6,5 @@ node_modules/
 vendor/
 service.registry.device/devices.json
 /log/
+temp_auto_push.bat
+temp_interactive_push.bat
